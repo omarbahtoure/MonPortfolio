@@ -32,6 +32,7 @@ export const skillsData: Skill[] = [
 
   // --- Backend ---
   { name: "Spring Boot", category: "Backend" },
+  { name: "Spring AI", category: "Backend" },
   { name: ".NET", category: "Backend" },
   { name: "Django REST Framework", category: "Backend" },
   { name: "RabbitMQ", category: "Backend" },
@@ -74,6 +75,9 @@ export const skillsData: Skill[] = [
   { name: "TensorFlow", category: "Data & IA" },
   { name: "PyTorch", category: "Data & IA" },
   { name: "Keras", category: "Data & IA" },
+  { name: "MCP", category: "Data & IA" },
+  { name: "Hadoop", category: "Data & IA" },
+  { name: "Spark", category: "Data & IA" },
   { name: "Claude Code", category: "Data & IA" },
   { name: "Antigravity", category: "Data & IA" },
   { name: "RAG", category: "Data & IA" },
@@ -112,6 +116,7 @@ export const skillsData: Skill[] = [
   { name: "Illustrator", category: "Tools" },
   { name: "Photoshop", category: "Tools" },
   { name: "Postman", category: "Tools" },
+  { name: "GitHub Copilot", category: "Tools" },
 
   // --- DevOps ---
   { name: "Docker", category: "DevOps" },

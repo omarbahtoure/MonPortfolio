@@ -65,4 +65,27 @@ export const educations: EducationData[] = [
       },
     },
   },
+  {
+    id: 3,
+    title: "Baccalaureate — Mathematical Sciences",
+    duration: "2019 – 2022",
+    institution: "Alkasum Albayhaki High School, Niamey, Niger",
+    translations: {
+      fr: {
+        title: "Baccalauréat — Sciences mathématiques",
+        duration: "2019 – 2022",
+        institution: "Lycée Alkasum Albayhaki, Niamey, Niger",
+      },
+      es: {
+        title: "Bachillerato — Ciencias Matemáticas",
+        duration: "2019 – 2022",
+        institution: "Liceo Alkasum Albayhaki, Niamey, Níger",
+      },
+      ar: {
+        title: "البكالوريا — شعبة العلوم الرياضية",
+        duration: "2019 – 2022",
+        institution: "ثانوية القاسم البيهقي، نيامي، النيجر",
+      },
+    },
+  },
 ];

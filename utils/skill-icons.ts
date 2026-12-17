@@ -42,6 +42,11 @@ import {
   SiPytorch,
   SiKeras,
   SiPydantic,
+  SiApachehadoop,
+  SiApachespark,
+  SiGithubcopilot,
+  SiModelcontextprotocol,
+  SiSpring,
 } from "react-icons/si";
 import { IconType } from "react-icons";
 import {
@@ -297,6 +302,17 @@ export const getSkillIcon = (skill: string): IconType => {
       return SiKeras;
     case "pydantic":
       return SiPydantic;
+    case "spring ai":
+      return SiSpring;
+    case "hadoop":
+      return SiApachehadoop;
+    case "spark":
+    case "apache spark":
+      return SiApachespark;
+    case "github copilot":
+      return SiGithubcopilot;
+    case "mcp":
+      return SiModelcontextprotocol;
     default:
       return TbCode;
   }
@@ -466,6 +482,13 @@ export const getSkillColor = (skill: string): string => {
       return "#d00000";
     case "pydantic":
       return "#e92063";
+    case "spring ai":
+      return "#6db33f";
+    case "hadoop":
+      return "#66ccff";
+    case "spark":
+    case "apache spark":
+      return "#e25a1c";
     default:
       return "";
   }

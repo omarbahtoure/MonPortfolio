@@ -43,6 +43,9 @@ import { DEFAULT_THEME, sanitizeTheme, type ThemeVM } from "./theme";
  */
 const CACHE_VERSION = "2026-12-17-cv-profile";
 
+const DEFAULT_RESUME_EN = personalData.resume;
+const DEFAULT_RESUME_FR = "/cv/oumar-bah-toure-cv-fr.pdf";
+
 export const CONTENT_TAGS = {
   hero: "hero",
   profile: "profile",
@@ -534,12 +537,23 @@ function loadProject(id: number) {
 // ------------------------------------------------------------------
 // Lectures publiques, dans la langue demandée
 // ------------------------------------------------------------------
+/**
+ * CV dans la langue de la page : le CV fourni par défaut existe en anglais
+ * (anglais, espagnol, arabe) et en français. Un CV publié dans l'admin
+ * (ou un lien externe) est servi tel quel dans toutes les langues.
+ */
+export function localizedResume(url: string, locale: Locale): string {
+  return url === DEFAULT_RESUME_EN && locale === "fr" ? DEFAULT_RESUME_FR : url;
+}
+
 export async function getSettings(locale: Locale = "en"): Promise<SettingsVM> {
-  return localize(await loadSettings(), locale, TRANSLATABLE.settings);
+  const s = localize(await loadSettings(), locale, TRANSLATABLE.settings);
+  return { ...s, resumeUrl: localizedResume(s.resumeUrl, locale) };
 }
 
 export async function getHero(locale: Locale = "en"): Promise<HeroVM> {
-  return localize(await loadHero(), locale, TRANSLATABLE.hero);
+  const h = localize(await loadHero(), locale, TRANSLATABLE.hero);
+  return { ...h, resumeUrl: localizedResume(h.resumeUrl, locale) };
 }
 
 export async function getProfile(locale: Locale = "en"): Promise<ProfileVM> {

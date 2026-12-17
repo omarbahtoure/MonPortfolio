@@ -22,9 +22,11 @@ test.describe("Site public", () => {
     // Profil à jour : portrait, CV fourni par défaut, stage AriMayi.
     await expect(page.getByRole("img", { name: /Portrait of/ })).toBeVisible();
     const cv = page.getByRole("link", { name: "Download CV" }).first();
-    await expect(cv).toHaveAttribute("href", "/cv/oumar-bah-toure-cv.pdf");
-    const pdf = await page.request.get("/cv/oumar-bah-toure-cv.pdf");
-    expect(pdf.status()).toBe(200);
+    await expect(cv).toHaveAttribute("href", "/cv/oumar-bah-toure-cv-en.pdf");
+    for (const lang of ["en", "fr"]) {
+      const pdf = await page.request.get(`/cv/oumar-bah-toure-cv-${lang}.pdf`);
+      expect(pdf.status()).toBe(200);
+    }
     await expect(
       page.locator("#experience").getByText("July 2026 – October 2026"),
     ).toBeVisible();
@@ -108,9 +110,12 @@ test.describe("Site public", () => {
   }) => {
     await page.goto("/projects");
     await expect(page.locator("article h3").first()).toHaveText(
-      "AriMayi — AI & Back-end Systems",
+      "Edge AI — Offline AI Assistant",
     );
-    await expect(page.locator("article h3").nth(1)).toHaveText("Yahya-Express");
+    await expect(page.locator("article h3").nth(1)).toHaveText(
+      "AriMayi — Technical-Debt Audit Platform",
+    );
+    await expect(page.locator("article h3").nth(2)).toHaveText("Yahya-Express");
     const images = page.locator("article img");
     await expect(images.first()).toBeVisible();
     const broken = await images.evaluateAll(
@@ -169,8 +174,13 @@ test.describe("Site public", () => {
     await page.goto("/fr/projects");
     await expect(page.locator("h1")).toHaveText("Toutes mes réalisations");
     await expect(page.locator("article").first()).toContainText(
-      "modules d'orchestration et de reporting",
+      "Assistant IA hors ligne",
     );
+    // Le CV français est servi sur la version française.
+    await page.goto("/fr");
+    await expect(
+      page.locator('a[href="/cv/oumar-bah-toure-cv-fr.pdf"]').first(),
+    ).toBeAttached();
   });
 
   test("langues : espagnol et arabe (droite à gauche)", async ({ page }) => {

@@ -284,7 +284,9 @@ async function main() {
             ? "image/png"
             : url.endsWith(".jpg") || url.endsWith(".jpeg")
               ? "image/jpeg"
-              : "image/*",
+              : url.endsWith(".webp")
+                ? "image/webp"
+                : "image/*",
           kind: MediaKind.IMAGE,
           alt: `${p.name.trim()} — image ${j + 1}`,
         },

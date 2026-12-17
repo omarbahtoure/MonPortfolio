@@ -22,6 +22,8 @@ export const personalData = {
     "https://stackexchange.com/users/31998031/bah-tour%c3%a9-oumar-toure",
   devUsername: "Toure Dev",
   leetcode: "https://leetcode.com",
-  // CV publié par défaut (fichier statique) ; remplaçable dans Admin › Paramètres.
-  resume: "/cv/oumar-bah-toure-cv.pdf",
+  // CV publié par défaut (fichier statique, version anglaise ; la version
+  // française /cv/oumar-bah-toure-cv-fr.pdf est servie sur /fr).
+  // Remplaçable dans Admin › Paramètres.
+  resume: "/cv/oumar-bah-toure-cv-en.pdf",
 };

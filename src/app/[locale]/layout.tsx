@@ -206,7 +206,7 @@ async function personJsonLd(locale: Locale) {
       addressCountry: "MA",
     },
     sameAs: [
-      "https://github.com/bahToureOumarToure",
+      "https://github.com/omarbahtoure",
       "https://www.linkedin.com/in/bahoumartoure",
     ],
   };

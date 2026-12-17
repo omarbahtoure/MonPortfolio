@@ -210,3 +210,9 @@ WHERE EXISTS (SELECT 1 FROM "Skill")
     OR (lower(v.name) = 'next.js' AND lower(s."name") IN ('next js', 'nextjs'))
     OR (lower(v.name) = 'typescript' AND lower(s."name") = 'ts'))
 ON CONFLICT ("id") DO NOTHING;
+
+UPDATE "Project" SET "codeUrl" = regexp_replace("codeUrl", 'github\.com/bahToureOumarToure', 'github.com/omarbahtoure', 'i')
+WHERE "codeUrl" ILIKE '%github.com/bahToureOumarToure%';
+
+UPDATE "SocialLink" SET "url" = regexp_replace("url", 'github\.com/bahToureOumarToure', 'github.com/omarbahtoure', 'i')
+WHERE "url" ILIKE '%github.com/bahToureOumarToure%';

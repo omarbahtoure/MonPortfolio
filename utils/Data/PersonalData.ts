@@ -13,7 +13,7 @@ export const personalData = {
   email: "o.t.bahtoure@gmail.com",
   phone: "+212 7 05 10 76 86",
   address: "Berkane/Maroc",
-  github: "https://github.com/bahToureOumarToure",
+  github: "https://github.com/omarbahtoure",
   facebook: "https://www.facebook.com/share/1EH283sJGJ/",
   Instagram: "https://www.instagram.com/otbtoure?igsh=dmR2emhhNGZ0Ynlm",
   linkedIn: "https://www.linkedin.com/in/bahoumartoure",

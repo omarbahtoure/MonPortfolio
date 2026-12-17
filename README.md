@@ -143,4 +143,4 @@ Voir [`example.env`](example.env) : EmailJS, `DATABASE_URL` / `DIRECT_URL`,
 
 - Email : [o.t.bahtoure@gmail.com](mailto:o.t.bahtoure@gmail.com)
 - LinkedIn : [linkedin.com/in/bahoumartoure](https://www.linkedin.com/in/bahoumartoure)
-- GitHub : [github.com/bahToureOumarToure](https://github.com/bahToureOumarToure)
+- GitHub : [github.com/omarbahtoure](https://github.com/omarbahtoure)

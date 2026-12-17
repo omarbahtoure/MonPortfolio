@@ -59,20 +59,16 @@ function Portrait({
           className={custom ? "object-cover" : "object-contain object-bottom"}
         />
       </div>
-      <figcaption className="absolute inset-x-4 bottom-4 flex items-center justify-between gap-3 rounded-2xl border bg-background/90 px-4 py-3 shadow-lg backdrop-blur sm:inset-x-6 sm:bottom-6">
-        <div className="min-w-0">
-          <p className="truncate text-sm font-semibold text-foreground">
-            <bdi>{name}</bdi>
-          </p>
-          <p className="truncate text-xs text-muted-foreground">
-            {designation}
-          </p>
-        </div>
+      <figcaption className="absolute inset-x-4 bottom-4 min-w-0 overflow-hidden rounded-2xl border bg-background/90 px-4 py-3 shadow-lg backdrop-blur sm:inset-x-6 sm:bottom-6">
+        <p className="truncate text-sm font-semibold text-foreground">
+          <bdi>{name}</bdi>
+        </p>
+        <p className="truncate text-xs text-muted-foreground">{designation}</p>
         {location && (
-          <span className="inline-flex shrink-0 items-center gap-1.5 text-xs text-muted-foreground">
-            <MapPin className="h-3.5 w-3.5 text-primary" />
-            {location}
-          </span>
+          <p className="mt-1 flex items-start gap-1.5 text-xs leading-snug text-muted-foreground">
+            <MapPin className="mt-px h-3.5 w-3.5 shrink-0 text-primary" />
+            <span>{location}</span>
+          </p>
         )}
       </figcaption>
     </figure>

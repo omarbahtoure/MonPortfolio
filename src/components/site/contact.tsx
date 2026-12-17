@@ -46,8 +46,8 @@ export default function Contact({
         title={t("title")}
         description={t("description")}
       />
-      <div className="grid gap-8 lg:grid-cols-[minmax(0,2fr)_minmax(0,3fr)] lg:gap-12">
-        <Reveal className="flex flex-col gap-3">
+      <div className="grid grid-cols-1 gap-8 lg:grid-cols-[minmax(0,2fr)_minmax(0,3fr)] lg:gap-12">
+        <Reveal className="flex min-w-0 flex-col gap-3">
           {items.map(({ icon: Icon, label, value, href }) => {
             const content = (
               <>
@@ -60,7 +60,7 @@ export default function Contact({
                   </span>
                   <span
                     dir="auto"
-                    className="block truncate text-sm font-medium text-foreground"
+                    className="block break-words text-sm font-medium text-foreground"
                   >
                     {value}
                   </span>

@@ -134,7 +134,7 @@ export const settingsContent: SettingsText & {
     "Portfolio of Bah Oumar Touré — software engineering student at ENIAD Berkane, Full-Stack & agentic AI. Open to a final-year internship (PFE) from February 2027.",
   footerTagline:
     "A curated showcase of high-performance full-stack applications, AI experiments, and intuitive digital experiences built with purpose.",
-  address: "Berkane, Morocco",
+  address: "Berkane / Oujda — available across Morocco & internationally",
   translations: {
     fr: {
       siteTitle: "Portfolio de Bah Oumar Touré",
@@ -142,7 +142,8 @@ export const settingsContent: SettingsText & {
         "Portfolio de Bah Oumar Touré — élève ingénieur en génie informatique à l'ENIAD Berkane, Full-Stack et IA agentique. Disponible pour un stage PFE dès février 2027.",
       footerTagline:
         "Une sélection d'applications full-stack performantes, d'expérimentations en IA et d'expériences numériques intuitives, conçues avec soin.",
-      address: "Berkane, Maroc",
+      address:
+        "Berkane / Oujda — disponible partout au Maroc et à l'international",
     },
     es: {
       siteTitle: "Portafolio de Bah Oumar Touré",
@@ -150,7 +151,8 @@ export const settingsContent: SettingsText & {
         "Portafolio de Bah Oumar Touré — estudiante de ingeniería informática en la ENIAD Berkane, Full-Stack e IA agéntica. Disponible para prácticas de fin de carrera desde febrero de 2027.",
       footerTagline:
         "Una selección de aplicaciones full-stack de alto rendimiento, experimentos de IA y experiencias digitales intuitivas, creadas con propósito.",
-      address: "Berkane, Marruecos",
+      address:
+        "Berkane / Oujda — disponible en todo Marruecos y a nivel internacional",
     },
     ar: {
       siteTitle: "معرض أعمال باه عمر توري",
@@ -158,7 +160,7 @@ export const settingsContent: SettingsText & {
         "معرض أعمال باه عمر توري — طالب مهندس بالمدرسة الوطنية للذكاء الاصطناعي والرقمنة ببركان. الذكاء الاصطناعي، البيانات، DevOps وFull-Stack.",
       footerTagline:
         "مجموعة مختارة من تطبيقات Full-Stack عالية الأداء وتجارب في الذكاء الاصطناعي وتجارب رقمية سلسة، صُنعت بعناية.",
-      address: "بركان، المغرب",
+      address: "بركان / وجدة — متاح في كامل المغرب وعلى المستوى الدولي",
     },
   },
 };

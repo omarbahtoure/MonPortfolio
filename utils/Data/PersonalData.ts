@@ -12,7 +12,7 @@ export const personalData = {
     "Software engineering student focused on Full-Stack development and agentic AI. Open to a final-year internship (PFE) from February 2027.",
   email: "o.t.bahtoure@gmail.com",
   phone: "+212 7 05 10 76 86",
-  address: "Berkane/Maroc",
+  address: "Berkane / Oujda, Morocco",
   github: "https://github.com/omarbahtoure",
   facebook: "https://www.facebook.com/share/1EH283sJGJ/",
   Instagram: "https://www.instagram.com/otbtoure?igsh=dmR2emhhNGZ0Ynlm",

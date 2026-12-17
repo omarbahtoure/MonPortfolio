@@ -41,7 +41,13 @@ import { DEFAULT_THEME, sanitizeTheme, type ThemeVM } from "./theme";
  * des données (sinon l'ancien contenu resterait servi jusqu'à la prochaine
  * modification dans l'admin).
  */
-const CACHE_VERSION = "2026-12-17-cv-profile";
+// Le cache de données Vercel survit aux redéploiements : la clé inclut aussi le
+// commit déployé, pour que chaque déploiement (et donc chaque migration SQL
+// appliquée au build) serve des données fraîches, sans bump manuel oublié.
+const CACHE_VERSION = [
+  "2026-12-18-edge-ai",
+  process.env.VERCEL_DEPLOYMENT_ID ?? process.env.VERCEL_GIT_COMMIT_SHA ?? "",
+].join(":");
 
 const DEFAULT_RESUME_EN = personalData.resume;
 const DEFAULT_RESUME_FR = "/cv/oumar-bah-toure-cv-fr.pdf";

@@ -17,8 +17,13 @@ const { PrismaClient } = prismaPkg;
 const args = new Set(process.argv.slice(2));
 const strict = args.has("--strict");
 const force = args.has("--force") || strict;
-const TIMEOUT_MS = 30_000;
-const SQL_DIR = join(fileURLToPath(new URL(".", import.meta.url)), "..", "prisma", "sql");
+const TIMEOUT_MS = 120_000;
+const SQL_DIR = join(
+  fileURLToPath(new URL(".", import.meta.url)),
+  "..",
+  "prisma",
+  "sql",
+);
 
 const url = process.env.DIRECT_URL || process.env.DATABASE_URL;
 const log = (msg) => console.log(`[db-sync] ${msg}`);
@@ -78,33 +83,61 @@ const LEDGER_DDL = `CREATE TABLE IF NOT EXISTS "_sql_migrations" (
 )`;
 
 async function main() {
-  const files = (await readdir(SQL_DIR)).filter((f) => f.endsWith(".sql")).sort();
+  const files = (await readdir(SQL_DIR))
+    .filter((f) => f.endsWith(".sql"))
+    .sort();
   if (files.length === 0) return log("aucune migration.");
   const prisma = new PrismaClient({ datasourceUrl: url });
   try {
     await prisma.$executeRawUnsafe(LEDGER_DDL);
     const applied = new Set(
-      (await prisma.$queryRawUnsafe('SELECT "name" FROM "_sql_migrations"')).map((r) => r.name),
+      (
+        await prisma.$queryRawUnsafe('SELECT "name" FROM "_sql_migrations"')
+      ).map((r) => r.name),
     );
+    const failed = [];
     for (const file of files) {
       if (applied.has(file)) continue;
       const sql = await readFile(join(SQL_DIR, file), "utf8");
-      for (const statement of statements(sql)) {
-        await prisma.$executeRawUnsafe(statement);
+      try {
+        // Un fichier = une transaction : jamais de migration à moitié appliquée.
+        await prisma.$transaction(
+          async (tx) => {
+            for (const statement of statements(sql)) {
+              await tx.$executeRawUnsafe(statement);
+            }
+            await tx.$executeRawUnsafe(
+              'INSERT INTO "_sql_migrations" ("name") VALUES ($1) ON CONFLICT ("name") DO NOTHING',
+              file,
+            );
+          },
+          { maxWait: 20_000, timeout: 90_000 },
+        );
+        log(`✓ ${file}`);
+      } catch (error) {
+        if (strict)
+          throw new Error(
+            `${file} : ${error instanceof Error ? error.message : error}`,
+          );
+        // Hors CI : on signale et on passe aux suivantes (rejouée au prochain build).
+        failed.push(file);
+        console.warn(
+          `[db-sync] ⚠ ${file} non appliquée : ${error instanceof Error ? error.message : error}`,
+        );
       }
-      await prisma.$executeRawUnsafe(
-        'INSERT INTO "_sql_migrations" ("name") VALUES ($1) ON CONFLICT ("name") DO NOTHING',
-        file,
-      );
-      log(`✓ ${file}`);
     }
+    if (failed.length)
+      console.warn(`[db-sync] ⚠ à rejouer : ${failed.join(", ")}`);
   } finally {
     await prisma.$disconnect();
   }
 }
 
 const timeout = new Promise((_, reject) =>
-  setTimeout(() => reject(new Error(`délai dépassé (${TIMEOUT_MS / 1000}s)`)), TIMEOUT_MS).unref(),
+  setTimeout(
+    () => reject(new Error(`délai dépassé (${TIMEOUT_MS / 1000}s)`)),
+    TIMEOUT_MS,
+  ).unref(),
 );
 
 try {
@@ -117,6 +150,8 @@ try {
     console.error(`[db-sync] ✗ échec : ${message}`);
     process.exit(1);
   }
-  console.warn(`[db-sync] ⚠ échec non bloquant : ${message} — le site utilisera ses valeurs par défaut.`);
+  console.warn(
+    `[db-sync] ⚠ échec non bloquant : ${message} — le site utilisera ses valeurs par défaut.`,
+  );
   process.exit(0);
 }

@@ -33,8 +33,9 @@ export const heroContent: HeroText & { translations: Record<Lang, HeroText> } =
     tagline: "Open to a final-year internship (PFE) · from February 2027",
     headingTop: "I build reliable back-ends",
     headingBottom: "and agentic AI products.",
-    designation: "Software Engineering & AI Student",
+    designation: "Software & AI Engineer",
     alternateWords: [
+      "Software & AI Engineer.",
       "Back-end Engineer.",
       "AI Engineer.",
       "Full-Stack Developer.",
@@ -49,8 +50,9 @@ export const heroContent: HeroText & { translations: Record<Lang, HeroText> } =
         tagline: "Disponible pour un stage PFE · dès février 2027",
         headingTop: "Je conçois des back-ends fiables",
         headingBottom: "et des produits d'IA agentique.",
-        designation: "Élève ingénieur en génie informatique & IA",
+        designation: "Ingénieur Software & IA",
         alternateWords: [
+          "Ingénieur Software & IA.",
           "Ingénieur back-end.",
           "Ingénieur IA.",
           "Développeur Full-Stack.",
@@ -66,8 +68,9 @@ export const heroContent: HeroText & { translations: Record<Lang, HeroText> } =
           "Disponible para prácticas de fin de carrera · desde febrero de 2027",
         headingTop: "Construyo back-ends fiables",
         headingBottom: "y productos de IA agéntica.",
-        designation: "Estudiante de ingeniería informática e IA",
+        designation: "Ingeniero de Software e IA",
         alternateWords: [
+          "Ingeniero de Software e IA.",
           "Ingeniero back-end.",
           "Ingeniero de IA.",
           "Desarrollador Full-Stack.",
@@ -82,8 +85,9 @@ export const heroContent: HeroText & { translations: Record<Lang, HeroText> } =
         tagline: "متاح لتدريب نهاية الدراسة (PFE) · ابتداءً من فبراير 2027",
         headingTop: "أبني أنظمة خلفية موثوقة",
         headingBottom: "ومنتجات ذكاء اصطناعي وكيلي.",
-        designation: "طالب مهندس في هندسة البرمجيات والذكاء الاصطناعي",
+        designation: "مهندس برمجيات وذكاء اصطناعي",
         alternateWords: [
+          "مهندس برمجيات وذكاء اصطناعي.",
           "مهندس أنظمة خلفية.",
           "مهندس ذكاء اصطناعي.",
           "مطوّر Full-Stack.",

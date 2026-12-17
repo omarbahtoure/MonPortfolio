@@ -21,6 +21,18 @@ type Fact = {
 };
 
 /** Fiche « En bref » : les informations qu'un recruteur cherche en premier. */
+/** Bonnes pratiques mises en avant (termes techniques, non traduits). */
+const PRACTICES = [
+  "Clean Code",
+  "SOLID",
+  "Design Patterns",
+  "System Design",
+  "Clean Architecture",
+  "Agile Scrum",
+  "Tests & QA",
+  "CI/CD",
+];
+
 function GlanceCard({
   facts,
   resumeUrl,
@@ -138,6 +150,21 @@ export default function About({
             {paragraphs.map((p, i) => (
               <p key={i}>{p}</p>
             ))}
+          </Reveal>
+          <Reveal className="mt-8">
+            <p className="mb-3 text-xs font-semibold uppercase tracking-[0.14em] text-primary">
+              {t("practices")}
+            </p>
+            <ul className="flex flex-wrap gap-2" dir="ltr">
+              {PRACTICES.map((name) => (
+                <li
+                  key={name}
+                  className="rounded-lg border bg-background px-3 py-1.5 text-sm font-medium text-foreground shadow-sm"
+                >
+                  {name}
+                </li>
+              ))}
+            </ul>
           </Reveal>
         </div>
 

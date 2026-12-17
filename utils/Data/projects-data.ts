@@ -24,7 +24,7 @@ export interface ProjectData extends ProjectText {
 export const projectsData: ProjectData[] = [
   {
     id: 13,
-    name: "Edge AI — Offline AI Assistant",
+    name: "Edge Computing & AI — Embedded Offline AI Assistant",
     description:
       "Academic project (PFM, team of 2): an Android AI assistant that runs 100% offline — voice commands, local LLM answers and image classification, with no data leaving the phone. Qwen3.5-0.8B and Vosk speech-to-text are embedded on the phone in a hexagonal architecture, with a model optimisation pipeline and EfficientNet-Lite image classification.",
     tools: [
@@ -57,7 +57,7 @@ export const projectsData: ProjectData[] = [
     ],
     translations: {
       fr: {
-        name: "Edge AI — Assistant IA hors ligne",
+        name: "Edge Computing & IA — Assistant IA embarqué hors ligne",
         description:
           "Projet académique (PFM, binôme) : un assistant IA Android qui fonctionne à 100 % hors ligne — commandes vocales, réponses d'un LLM local et classification d'images, sans qu'aucune donnée ne quitte le téléphone. Qwen3.5-0.8B et la reconnaissance vocale Vosk sont embarqués sur le smartphone en architecture hexagonale, avec un pipeline d'optimisation des modèles et une classification d'images EfficientNet-Lite.",
         role: "Développeur Edge AI et mobile (académique)",
@@ -74,7 +74,7 @@ export const projectsData: ProjectData[] = [
         ],
       },
       es: {
-        name: "Edge AI — Asistente de IA sin conexión",
+        name: "Edge Computing e IA — Asistente de IA embebido sin conexión",
         description:
           "Proyecto académico (PFM, en pareja): un asistente de IA para Android que funciona 100 % sin conexión — comandos de voz, respuestas de un LLM local y clasificación de imágenes, sin que ningún dato salga del teléfono. Qwen3.5-0.8B y el reconocimiento de voz Vosk se integran en el teléfono con una arquitectura hexagonal, junto con un pipeline de optimización de modelos y clasificación de imágenes con EfficientNet-Lite.",
         role: "Desarrollador Edge AI y móvil (académico)",
@@ -91,7 +91,7 @@ export const projectsData: ProjectData[] = [
         ],
       },
       ar: {
-        name: "Edge AI — مساعد ذكاء اصطناعي دون اتصال",
+        name: "الحوسبة الطرفية والذكاء الاصطناعي — مساعد ذكاء اصطناعي مدمج دون اتصال",
         description:
           "مشروع أكاديمي (PFM، ضمن ثنائي): مساعد ذكاء اصطناعي على Android يعمل دون اتصال بنسبة 100% — أوامر صوتية وإجابات من نموذج لغة محلي وتصنيف للصور، دون أن تغادر أي بيانات الهاتف. تم تضمين Qwen3.5-0.8B والتعرّف على الكلام Vosk في الهاتف بمعمارية سداسية، مع خط لتحسين النماذج وتصنيف الصور بـ EfficientNet-Lite.",
         role: "مطوّر Edge AI وتطبيقات الهاتف (أكاديمي)",
@@ -194,6 +194,98 @@ export const projectsData: ProjectData[] = [
     },
   },
   {
+    id: 1,
+    name: "HubEats",
+    description:
+      "Food-delivery marketplace built as my end-of-year project (PFA): customers, restaurants and couriers on a platform of 9 microservices (Spring Cloud Gateway, Eureka, RabbitMQ), with real-time order tracking over WebSocket, resilience (Resilience4j), observability (Prometheus, Grafana) and Docker containerisation. The platform also includes an intelligent solution.",
+    tools: [
+      "Spring Boot",
+      "Spring Cloud",
+      "React",
+      "Flutter",
+      "PostgreSQL",
+      "Redis",
+      "RabbitMQ",
+      "WebSocket",
+      "Firebase",
+      "MinIO/S3",
+      "Docker",
+      "Prometheus",
+      "Grafana",
+    ],
+    role: "Software Engineer — end-of-year project (PFA)",
+    code: "https://github.com/omarbahtoure/hubeats",
+    demo: "",
+    date: "2026-06-15",
+    images: ["/projects/hubeats/landing.png"],
+    videos: [""],
+    highlights: [
+      "Microservices architecture: 9 services behind Spring Cloud Gateway, with Eureka service discovery and RabbitMQ messaging.",
+      "Real-time order and courier tracking over WebSocket.",
+      "Resilience with Resilience4j (circuit breakers, retries) and observability with Prometheus and Grafana.",
+      "Web (React) and mobile (Flutter) clients; storage with PostgreSQL, Redis, Firebase and MinIO/S3.",
+      "Integration of an intelligent solution into the platform.",
+    ],
+    challenges: [
+      "Keeping data consistent across 9 independent services.",
+      "Real-time synchronisation between customers, restaurants and couriers.",
+      "Making the platform resilient and observable when a service fails.",
+    ],
+    translations: {
+      fr: {
+        description:
+          "Marketplace de livraison de repas développée comme Projet de Fin d'Année (PFA) : clients, restaurants et livreurs sur une plateforme de 9 microservices (Spring Cloud Gateway, Eureka, RabbitMQ), avec suivi temps réel par WebSocket, résilience (Resilience4j), observabilité (Prometheus, Grafana) et conteneurisation Docker. La plateforme intègre également une solution intelligente.",
+        role: "Software Engineer — Projet de Fin d'Année (PFA)",
+        highlights: [
+          "Architecture microservices : 9 services derrière Spring Cloud Gateway, découverte de services Eureka et messagerie RabbitMQ.",
+          "Suivi des commandes et des livreurs en temps réel par WebSocket.",
+          "Résilience avec Resilience4j (circuit breakers, retries) et observabilité avec Prometheus et Grafana.",
+          "Clients web (React) et mobile (Flutter) ; stockage PostgreSQL, Redis, Firebase et MinIO/S3.",
+          "Intégration d'une solution intelligente à la plateforme.",
+        ],
+        challenges: [
+          "Garder des données cohérentes entre 9 services indépendants.",
+          "Synchroniser en temps réel clients, restaurants et livreurs.",
+          "Rendre la plateforme résiliente et observable quand un service tombe.",
+        ],
+      },
+      es: {
+        description:
+          "Marketplace de reparto de comida desarrollado como proyecto de fin de curso (PFA): clientes, restaurantes y repartidores en una plataforma de 9 microservicios (Spring Cloud Gateway, Eureka, RabbitMQ), con seguimiento en tiempo real por WebSocket, resiliencia (Resilience4j), observabilidad (Prometheus, Grafana) y contenedores Docker. La plataforma también integra una solución inteligente.",
+        role: "Software Engineer — proyecto de fin de curso (PFA)",
+        highlights: [
+          "Arquitectura de microservicios: 9 servicios tras Spring Cloud Gateway, con descubrimiento Eureka y mensajería RabbitMQ.",
+          "Seguimiento de pedidos y repartidores en tiempo real por WebSocket.",
+          "Resiliencia con Resilience4j (circuit breakers, reintentos) y observabilidad con Prometheus y Grafana.",
+          "Clientes web (React) y móvil (Flutter); almacenamiento con PostgreSQL, Redis, Firebase y MinIO/S3.",
+          "Integración de una solución inteligente en la plataforma.",
+        ],
+        challenges: [
+          "Mantener datos coherentes entre 9 servicios independientes.",
+          "Sincronizar en tiempo real clientes, restaurantes y repartidores.",
+          "Hacer la plataforma resiliente y observable cuando falla un servicio.",
+        ],
+      },
+      ar: {
+        description:
+          "منصة لتوصيل الطعام طُوّرت كمشروع نهاية السنة (PFA): الزبائن والمطاعم وعمال التوصيل على منصة من 9 خدمات مصغّرة (Spring Cloud Gateway وEureka وRabbitMQ)، مع تتبع فوري عبر WebSocket، ومرونة (Resilience4j)، ومراقبة (Prometheus وGrafana)، وحاويات Docker. تدمج المنصة أيضًا حلًا ذكيًا.",
+        role: "مهندس برمجيات — مشروع نهاية السنة (PFA)",
+        highlights: [
+          "معمارية خدمات مصغّرة: 9 خدمات خلف Spring Cloud Gateway، مع اكتشاف الخدمات Eureka والمراسلة RabbitMQ.",
+          "تتبع الطلبات وعمال التوصيل في الوقت الفعلي عبر WebSocket.",
+          "المرونة مع Resilience4j والمراقبة مع Prometheus وGrafana.",
+          "واجهات ويب (React) وهاتف (Flutter)؛ تخزين عبر PostgreSQL وRedis وFirebase وMinIO/S3.",
+          "دمج حل ذكي في المنصة.",
+        ],
+        challenges: [
+          "الحفاظ على اتساق البيانات بين 9 خدمات مستقلة.",
+          "المزامنة الفورية بين الزبائن والمطاعم وعمال التوصيل.",
+          "جعل المنصة مرنة وقابلة للمراقبة عند تعطّل خدمة.",
+        ],
+      },
+    },
+  },
+  {
     id: 9,
     name: "Yahya-Express",
     description:
@@ -273,11 +365,12 @@ export const projectsData: ProjectData[] = [
     ],
     role: "Full-Stack Developer",
     code: "https://github.com/omarbahtoure/profila-app",
-    demo: "https://profila.bahoumartoure.com/",
+    demo: "https://profila-app.vercel.app/",
     date: "2026-02-15",
     images: ["/projects/profila/cover.png"],
     videos: [""],
     highlights: [
+      "Publicly deployed: generates a targeted CV in under 3 minutes, already used by more than 10 students.",
       "Built a Next.js single-page web app integrating the Gemini Flash 2.5 model to automatically tailor the résumé to each job offer.",
       "Responsive, mobile-first interface with Tailwind CSS.",
     ],
@@ -292,6 +385,7 @@ export const projectsData: ProjectData[] = [
           "Plateforme web SPA de gestion de profil professionnel permettant de créer, personnaliser et partager une carte de visite numérique moderne. Intègre le modèle Gemini Flash 2.5 pour adapter automatiquement le CV aux différentes offres d'emploi. Architecture backend robuste avec API REST, authentification sécurisée et interface responsive mettant en avant compétences et réalisations.",
         role: "Développeur Full-Stack",
         highlights: [
+          "Plateforme publique déployée : génère un CV ciblé en moins de 3 minutes, déjà utilisée par plus de 10 étudiants.",
           "Conception d'une application web SPA avec Next.js intégrant le modèle Gemini Flash 2.5 pour l'adaptation automatique du CV aux différentes offres.",
           "Interface responsive optimisée mobile-first avec Tailwind CSS.",
         ],
@@ -306,6 +400,7 @@ export const projectsData: ProjectData[] = [
           "Plataforma web SPA para gestionar un perfil profesional: crear, personalizar y compartir una tarjeta de visita digital moderna. Integra el modelo Gemini Flash 2.5 para adaptar automáticamente el CV a cada oferta de empleo. Back-end sólido con API REST, autenticación segura e interfaz responsive que destaca habilidades y logros.",
         role: "Desarrollador Full-Stack",
         highlights: [
+          "Plataforma pública desplegada: genera un CV adaptado en menos de 3 minutos, ya utilizada por más de 10 estudiantes.",
           "Desarrollo de una aplicación web SPA con Next.js que integra el modelo Gemini Flash 2.5 para adaptar automáticamente el CV a cada oferta.",
           "Interfaz responsive pensada primero para móvil con Tailwind CSS.",
         ],
@@ -320,6 +415,7 @@ export const projectsData: ProjectData[] = [
           "منصة ويب أحادية الصفحة لإدارة الملف المهني: إنشاء بطاقة أعمال رقمية عصرية وتخصيصها ومشاركتها. تدمج نموذج Gemini Flash 2.5 لتكييف السيرة الذاتية تلقائيًا مع كل عرض عمل. واجهة خلفية متينة مع واجهة REST ومصادقة آمنة وواجهة متجاوبة تبرز المهارات والإنجازات.",
         role: "مطوّر Full-Stack",
         highlights: [
+          "منصة عامة منشورة: تُنشئ سيرة ذاتية موجّهة في أقل من 3 دقائق، ويستخدمها أكثر من 10 طلاب.",
           "تطوير تطبيق ويب أحادي الصفحة بـ Next.js يدمج نموذج Gemini Flash 2.5 لتكييف السيرة الذاتية تلقائيًا مع كل عرض.",
           "واجهة متجاوبة مصممة للهاتف أولًا باستخدام Tailwind CSS.",
         ],
@@ -327,80 +423,6 @@ export const projectsData: ProjectData[] = [
           "تحسين زمن التحميل والعرض من جهة الخادم (SSR).",
           "تنظيم استدعاءات واجهة Gemini مع إدارة السياق والتكاليف.",
           "ضمان تجاوب الواجهة مع جميع أحجام الشاشات.",
-        ],
-      },
-    },
-  },
-  {
-    id: 1,
-    name: "HubEats",
-    description:
-      "Full-stack food delivery platform inspired by marketplaces such as Uber Eats, built as my end-of-year project (PFA). Covers the whole order / payment / courier tracking cycle with a modern customer interface, a restaurant space and a real-time courier dashboard. The project also includes an intelligent solution.",
-    tools: ["Spring Boot", "React", "PostgresSql", "Docker", "REST API"],
-    role: "Full-Stack Developer (end-of-year project)",
-    code: "https://github.com/omarbahtoure/hubeats",
-    demo: "",
-    date: "2025-12-20",
-    images: ["/projects/hubeats/landing.png"],
-    videos: [""],
-    highlights: [
-      "End-to-end design of a multi-party marketplace (customer, restaurant, courier).",
-      "Real-time order tracking.",
-      "Docker containerisation to simplify deployment.",
-      "Integration of an intelligent solution into the platform.",
-    ],
-    challenges: [
-      "Modelling a complex workflow between 3 types of users.",
-      "Real-time synchronisation between the back-end and the courier interface.",
-      "Handling payment transactions and order persistence.",
-    ],
-    translations: {
-      fr: {
-        description:
-          "Plateforme full-stack de livraison de restauration inspirée des marketplaces type Uber Eats, développée comme Projet de Fin d'Année (PFA). Couvre l'ensemble du cycle commande/paiement/suivi livreur avec une interface client moderne, un espace restaurateur, et un dashboard livreur en temps réel. Le projet intègre également une solution intelligente.",
-        role: "Développeur Full-Stack (PFA)",
-        highlights: [
-          "Conception complète d'une marketplace multi-acteurs (client, restaurateur, livreur).",
-          "Mise en place d'un suivi de commande en temps réel.",
-          "Conteneurisation Docker pour faciliter le déploiement.",
-          "Intégration d'une solution intelligente à la plateforme.",
-        ],
-        challenges: [
-          "Modélisation d'un workflow complexe entre 3 types d'utilisateurs.",
-          "Synchronisation temps réel entre back-end et interface livreur.",
-          "Gestion des transactions de paiement et de la persistance des commandes.",
-        ],
-      },
-      es: {
-        description:
-          "Plataforma full-stack de reparto de comida inspirada en marketplaces como Uber Eats, desarrollada como proyecto de fin de curso (PFA). Cubre todo el ciclo de pedido, pago y seguimiento del repartidor, con una interfaz de cliente moderna, un espacio para restaurantes y un panel de repartidor en tiempo real. El proyecto también integra una solución inteligente.",
-        role: "Desarrollador Full-Stack (proyecto de fin de curso)",
-        highlights: [
-          "Diseño completo de un marketplace con varios actores (cliente, restaurante, repartidor).",
-          "Seguimiento de pedidos en tiempo real.",
-          "Contenedorización con Docker para facilitar el despliegue.",
-          "Integración de una solución inteligente en la plataforma.",
-        ],
-        challenges: [
-          "Modelado de un flujo de trabajo complejo entre 3 tipos de usuarios.",
-          "Sincronización en tiempo real entre el back-end y la interfaz del repartidor.",
-          "Gestión de las transacciones de pago y de la persistencia de los pedidos.",
-        ],
-      },
-      ar: {
-        description:
-          "منصة Full-Stack لتوصيل الطعام مستوحاة من منصات مثل Uber Eats، طُوّرت كمشروع نهاية السنة (PFA). تغطي الدورة الكاملة للطلب والدفع وتتبع عامل التوصيل، مع واجهة زبون عصرية وفضاء للمطاعم ولوحة تحكم لعامل التوصيل في الوقت الفعلي. يدمج المشروع أيضًا حلًا ذكيًا.",
-        role: "مطوّر Full-Stack (مشروع نهاية السنة)",
-        highlights: [
-          "تصميم كامل لمنصة متعددة الأطراف (الزبون، المطعم، عامل التوصيل).",
-          "تتبع الطلبات في الوقت الفعلي.",
-          "حاويات Docker لتسهيل النشر.",
-          "دمج حل ذكي في المنصة.",
-        ],
-        challenges: [
-          "نمذجة سير عمل معقد بين 3 أنواع من المستخدمين.",
-          "المزامنة الفورية بين الواجهة الخلفية وواجهة عامل التوصيل.",
-          "إدارة معاملات الدفع وحفظ الطلبات.",
         ],
       },
     },

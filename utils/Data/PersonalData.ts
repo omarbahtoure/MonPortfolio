@@ -1,7 +1,7 @@
 export const personalData = {
   name: "< Bah Oumar Touré />",
   profile: "/profile-portrait.webp",
-  designation: "Software Engineering & AI Student",
+  designation: "Software & AI Engineer",
   designationAlternateWords: [
     "Back-end Engineer.",
     "AI Engineer.",

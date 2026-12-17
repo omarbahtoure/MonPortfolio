@@ -110,12 +110,12 @@ test.describe("Site public", () => {
   }) => {
     await page.goto("/projects");
     await expect(page.locator("article h3").first()).toHaveText(
-      "Edge AI — Offline AI Assistant",
+      "Edge Computing & AI — Embedded Offline AI Assistant",
     );
     await expect(page.locator("article h3").nth(1)).toHaveText(
       "AriMayi — Technical-Debt Audit Platform",
     );
-    await expect(page.locator("article h3").nth(2)).toHaveText("Yahya-Express");
+    await expect(page.locator("article h3").nth(2)).toHaveText("HubEats");
     const images = page.locator("article img");
     await expect(images.first()).toBeVisible();
     const broken = await images.evaluateAll(
@@ -174,7 +174,7 @@ test.describe("Site public", () => {
     await page.goto("/fr/projects");
     await expect(page.locator("h1")).toHaveText("Toutes mes réalisations");
     await expect(page.locator("article").first()).toContainText(
-      "Assistant IA hors ligne",
+      "Assistant IA embarqué hors ligne",
     );
     // Le CV français est servi sur la version française.
     await page.goto("/fr");

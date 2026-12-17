@@ -35,10 +35,14 @@
   "About": {
     "eyebrow": "À propos",
     "location": "Localisation",
-    "status": "Statut",
-    "statusValue": "Ouvert aux opportunités",
+    "status": "Disponibilité",
+    "statusValue": "Stage PFE dès février 2027",
     "email": "Email",
-    "portraitAlt": "Portrait de {name}"
+    "portraitAlt": "Portrait de {name}",
+    "glance": "En bref",
+    "education": "Formation",
+    "phone": "Téléphone",
+    "resume": "Télécharger mon CV"
   },
   "Journey": {
     "eyebrow": "Parcours",

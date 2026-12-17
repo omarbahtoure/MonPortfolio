@@ -1,7 +1,9 @@
 // Thème du site (mode clair/sombre, couleur d'accent, arrondis).
 // Module pur, partagé entre le serveur (génération CSS) et l'admin (aperçu).
 import {
+  hexToHsl,
   hexToHslTriplet,
+  hslToHex,
   luminance,
   normalizeHex,
   readableForeground,
@@ -21,11 +23,13 @@ export const THEME_RADII: ThemeRadius[] = ["sm", "md", "lg", "xl"];
 
 export const DEFAULT_THEME: ThemeVM = {
   mode: "light",
-  accent: "#dc2626",
+  // Bleu marine tiré de la photo de profil (pull) ; éclairci en mode sombre.
+  accent: "#253882",
   radius: "lg",
 };
 
 export const ACCENT_PRESETS: { name: string; value: string }[] = [
+  { name: "Bleu marine", value: "#253882" },
   { name: "Rouge", value: "#dc2626" },
   { name: "Orange", value: "#ea580c" },
   { name: "Ambre", value: "#d97706" },
@@ -98,7 +102,29 @@ export function brandVars(
     return { brand: "240 10% 4%", foreground: "0 0% 100%" };
   if (surface === "dark" && l < NEAR_BLACK)
     return { brand: "0 0% 98%", foreground: "240 10% 4%" };
-  return { brand: hexToHslTriplet(hex)!, foreground: readableForeground(hex) };
+  // Sur fond sombre, une teinte foncée (ex. bleu marine) manquerait de
+  // contraste : on l'éclaircit, même teinte, jusqu'au seuil WCAG AA.
+  const shown = surface === "dark" ? lightenForDark(hex) : hex;
+  return {
+    brand: hexToHslTriplet(shown)!,
+    foreground: readableForeground(shown),
+  };
+}
+
+const DARK_SURFACE = "#0a0a0b";
+
+/** Éclaircit une couleur jusqu'à un contraste ≥ 4,5 sur le fond sombre. */
+export function lightenForDark(hex: string): string {
+  const hsl = hexToHsl(hex);
+  if (!hsl) return hex;
+  const [h, s] = hsl;
+  let l = hsl[2];
+  let out = hex;
+  while (contrastRatio(out, DARK_SURFACE) < 4.5 && l < 0.9) {
+    l = Math.min(0.9, l + 0.02);
+    out = hslToHex(h, Math.max(s, 0.5), l);
+  }
+  return out;
 }
 
 /** Feuille de style injectée dans <head> : surcharge des tokens du design system. */

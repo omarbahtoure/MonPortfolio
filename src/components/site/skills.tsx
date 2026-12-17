@@ -76,8 +76,8 @@ function MarqueeRow({
         style={style}
       >
         <ul className="flex shrink-0 gap-3 pr-3 motion-reduce:flex-wrap">
-          {skills.map((s) => (
-            <SkillPill key={s.name} skill={s} />
+          {skills.map((s, i) => (
+            <SkillPill key={`${s.name}-${i}`} skill={s} />
           ))}
           {filler.map((s, i) => (
             <SkillPill key={`f-${i}`} skill={s} hidden />

@@ -316,7 +316,7 @@ model AuditLog {
 model SiteTheme {
   id        String   @id @default("singleton")
   mode      String   @default("light") // "light" | "dark" | "system"
-  accent    String   @default("#dc2626") // couleur d'accent (#rrggbb)
+  accent    String   @default("#253882") // couleur d'accent (#rrggbb)
   radius    String   @default("lg") // "sm" | "md" | "lg" | "xl"
   updatedAt DateTime @updatedAt
 }

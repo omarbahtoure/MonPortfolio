@@ -14,95 +14,95 @@ export interface ExperienceData extends ExperienceText {
 
 export const experiences: ExperienceData[] = [
   {
-    id: 1,
-    title: "Looking for a summer internship (PFA)",
-    company: "Open to opportunities",
-    duration: "July 2026 – September 2026",
-    details: [
-      "Looking for a 2- to 3-month summer internship to apply my academic knowledge to real software projects.",
-      "Eager to support a technical team on Full-Stack (Spring Boot) or Data/AI development work.",
-      "Motivated to learn industry best practices, work with Agile methods and grow my technical skills.",
-      "Available on site (Oujda-Berkane, Morocco) or remotely.",
-    ],
-    translations: {
-      fr: {
-        title: "À la recherche d'un stage d'été (PFA)",
-        company: "À l'écoute d'opportunités",
-        duration: "Juillet 2026 – Septembre 2026",
-        details: [
-          "À la recherche d'un stage d'été de 2 à 3 mois pour appliquer mes connaissances académiques sur des projets Software concrets.",
-          "Désireux d'accompagner une équipe technique sur des missions en développement Full-Stack (Spring Boot) ou Data/IA.",
-          "Motivé pour apprendre les bonnes pratiques de l'industrie, travailler en méthode Agile et monter en compétences techniques.",
-          "Disponible pour des missions en présentiel (Oujda-Berkane/Maroc) ou en @Remote.",
-        ],
-      },
-      es: {
-        title: "En busca de prácticas de verano (PFA)",
-        company: "Abierto a oportunidades",
-        duration: "Julio de 2026 – Septiembre de 2026",
-        details: [
-          "Busco prácticas de verano de 2 a 3 meses para aplicar mis conocimientos académicos en proyectos de software reales.",
-          "Con ganas de apoyar a un equipo técnico en tareas de desarrollo Full-Stack (Spring Boot) o de Data/IA.",
-          "Motivado para aprender las buenas prácticas del sector, trabajar con metodologías ágiles y reforzar mis competencias técnicas.",
-          "Disponible de forma presencial (Oujda-Berkane, Marruecos) o en remoto.",
-        ],
-      },
-      ar: {
-        title: "أبحث عن تدريب صيفي (PFA)",
-        company: "منفتح على الفرص",
-        duration: "يوليو 2026 – سبتمبر 2026",
-        details: [
-          "أبحث عن تدريب صيفي لمدة شهرين إلى ثلاثة أشهر لتطبيق معارفي الأكاديمية على مشاريع برمجية حقيقية.",
-          "متحمس لمرافقة فريق تقني في مهام تطوير Full-Stack (Spring Boot) أو البيانات والذكاء الاصطناعي.",
-          "متحفز لتعلم أفضل ممارسات المهنة والعمل وفق منهجية Agile وتطوير مهاراتي التقنية.",
-          "متاح للعمل حضوريًا (وجدة - بركان، المغرب) أو عن بُعد.",
-        ],
-      },
-    },
-  },
-  {
     id: 2,
     title: "Looking for a final-year internship (PFE)",
     company: "Open to pre-hiring opportunities",
-    duration: "January 2027 – July 2027",
+    duration: "From February 2027 (6 months)",
     details: [
       "Looking for a 6-month internship to complete my degree and launch my career as a junior software engineer.",
       "Interested in R&D topics or projects combining Web/Mobile development and Artificial Intelligence.",
       "Ready to take on a complete engineering problem, from software architecture design through to deployment.",
-      "Keen to join a team that values mentoring and continuous learning.",
+      "Available on site and/or remotely, with a possible pre-hiring.",
     ],
     translations: {
       fr: {
         title: "À la recherche d'un stage de fin d'études (PFE)",
         company: "Ouvert aux opportunités de pré-embauche",
-        duration: "Janvier 2027 – Juillet 2027",
+        duration: "À partir de février 2027 (6 mois)",
         details: [
           "À la recherche d'un stage de 6 mois pour valider mon diplôme et lancer ma carrière d'ingénieur Software junior.",
           "Intéressé par des sujets R&D ou des projets alliant développement Web/Mobile et Intelligence Artificielle.",
           "Prêt à m'investir sur une problématique d'ingénierie complète, de la conception de l'architecture logicielle jusqu'au déploiement.",
-          "Souhaitant intégrer une équipe qui valorise le mentorat et l'apprentissage continu.",
+          "Disponible sur site et/ou à distance, avec possibilité de pré-embauche.",
         ],
       },
       es: {
         title: "En busca de prácticas de fin de carrera (PFE)",
         company: "Abierto a oportunidades de preincorporación",
-        duration: "Enero de 2027 – Julio de 2027",
+        duration: "A partir de febrero de 2027 (6 meses)",
         details: [
           "Busco unas prácticas de 6 meses para obtener mi título e iniciar mi carrera como ingeniero de software junior.",
           "Interesado en temas de I+D o en proyectos que combinen desarrollo web/móvil e Inteligencia Artificial.",
           "Dispuesto a implicarme en un problema de ingeniería completo, desde el diseño de la arquitectura de software hasta el despliegue.",
-          "Deseo unirme a un equipo que valore la mentoría y el aprendizaje continuo.",
+          "Disponible de forma presencial y/o en remoto, con posibilidad de preincorporación.",
         ],
       },
       ar: {
         title: "أبحث عن تدريب نهاية الدراسة (PFE)",
         company: "منفتح على فرص ما قبل التوظيف",
-        duration: "يناير 2027 – يوليو 2027",
+        duration: "ابتداءً من فبراير 2027 (6 أشهر)",
         details: [
           "أبحث عن تدريب لمدة 6 أشهر لنيل شهادتي وبدء مسيرتي كمهندس برمجيات مبتدئ.",
           "مهتم بمواضيع البحث والتطوير أو بالمشاريع التي تجمع بين تطوير الويب والهاتف والذكاء الاصطناعي.",
           "مستعد للانخراط في إشكالية هندسية متكاملة، من تصميم معمارية البرمجيات إلى النشر.",
-          "أرغب في الانضمام إلى فريق يقدّر التأطير والتعلم المستمر.",
+          "متاح حضوريًا و/أو عن بُعد، مع إمكانية ما قبل التوظيف.",
+        ],
+      },
+    },
+  },
+  {
+    id: 3,
+    title: "Software Engineering Intern — AI & Back-end Systems",
+    company: "AriMayi · Île-de-France (remote)",
+    duration: "July 2026 – October 2026",
+    details: [
+      "Designed and built orchestration and reporting modules that integrate AI analysis results into risk scores and recommendations.",
+      "Architected a robust event-driven solution to coordinate the modules and aggregate data.",
+      "Developed multi-tenant REST APIs with traceability and idempotency, including automated tests to guarantee code quality.",
+      "Stack: Python, Django, Django REST Framework, PostgreSQL, Pydantic, LangChain, Pytest, HTTPX, OpenAPI, Docker, Next.js, Nginx, LLM, UML.",
+    ],
+    translations: {
+      fr: {
+        title: "Stagiaire ingénieur logiciel — IA et systèmes back-end",
+        company: "AriMayi · Île-de-France (à distance)",
+        duration: "Juillet 2026 – Octobre 2026",
+        details: [
+          "Conçu et développé des modules d'orchestration et de reporting intégrant les résultats d'analyse IA pour les scores de risque et les recommandations.",
+          "Architecturé une solution événementielle robuste pour coordonner les modules et agréger les données.",
+          "Développé des API REST multi-tenant avec traçabilité et idempotence, incluant des tests automatisés pour garantir la qualité du code.",
+          "Stack : Python, Django, Django REST Framework, PostgreSQL, Pydantic, LangChain, Pytest, HTTPX, OpenAPI, Docker, Next.js, Nginx, LLM, UML.",
+        ],
+      },
+      es: {
+        title: "Ingeniero de software en prácticas — IA y sistemas back-end",
+        company: "AriMayi · Île-de-France (en remoto)",
+        duration: "Julio de 2026 – Octubre de 2026",
+        details: [
+          "Diseñé y desarrollé módulos de orquestación y de informes que integran los resultados de análisis de IA en puntuaciones de riesgo y recomendaciones.",
+          "Diseñé una arquitectura orientada a eventos robusta para coordinar los módulos y agregar los datos.",
+          "Desarrollé API REST multi-tenant con trazabilidad e idempotencia, con pruebas automatizadas para garantizar la calidad del código.",
+          "Stack: Python, Django, Django REST Framework, PostgreSQL, Pydantic, LangChain, Pytest, HTTPX, OpenAPI, Docker, Next.js, Nginx, LLM, UML.",
+        ],
+      },
+      ar: {
+        title: "متدرب مهندس برمجيات — الذكاء الاصطناعي والأنظمة الخلفية",
+        company: "AriMayi · إيل دو فرانس (عن بُعد)",
+        duration: "يوليو 2026 – أكتوبر 2026",
+        details: [
+          "صمّمت وطوّرت وحدات تنسيق وتقارير تدمج نتائج تحليل الذكاء الاصطناعي في درجات المخاطر والتوصيات.",
+          "صمّمت معمارية متينة قائمة على الأحداث لتنسيق الوحدات وتجميع البيانات.",
+          "طوّرت واجهات REST متعددة المستأجرين مع التتبع وعدم التكرار، مع اختبارات آلية لضمان جودة الشيفرة.",
+          "التقنيات: Python وDjango وDjango REST Framework وPostgreSQL وPydantic وLangChain وPytest وHTTPX وOpenAPI وDocker وNext.js وNginx وLLM وUML.",
         ],
       },
     },

@@ -35,10 +35,14 @@
   "About": {
     "eyebrow": "نبذة عني",
     "location": "الموقع",
-    "status": "الوضع",
-    "statusValue": "منفتح على الفرص",
+    "status": "التوفر",
+    "statusValue": "تدريب نهاية الدراسة (PFE) ابتداءً من فبراير 2027",
     "email": "البريد الإلكتروني",
-    "portraitAlt": "صورة {name}"
+    "portraitAlt": "صورة {name}",
+    "glance": "باختصار",
+    "education": "التكوين",
+    "phone": "الهاتف",
+    "resume": "تحميل سيرتي الذاتية"
   },
   "Journey": {
     "eyebrow": "المسار",

@@ -84,9 +84,11 @@ test.describe("Admin", () => {
     browser,
   }) => {
     const visitor = await browser.newPage();
-    // Sans activité, la rubrique n'apparaît pas sur le site.
+    // Les activités du CV sont présentes par défaut.
     await visitor.goto("/");
-    await expect(visitor.locator("#activities")).toHaveCount(0);
+    await expect(
+      visitor.locator("#activities").getByText("Napolitano · Berkane, Morocco"),
+    ).toBeVisible();
 
     await login(page);
     await page.goto("/admin/activities");
@@ -128,7 +130,9 @@ test.describe("Admin", () => {
     await row.getByRole("button", { name: "Supprimer" }).click();
     await expect(page.getByText("Supprimé.")).toBeVisible();
     await visitor.goto("/");
-    await expect(visitor.locator("#activities")).toHaveCount(0);
+    await expect(visitor.locator("#activities").getByText(title)).toHaveCount(
+      0,
+    );
     await visitor.close();
   });
 
@@ -148,7 +152,7 @@ test.describe("Admin", () => {
     await login(page);
     await page.goto("/admin/appearance");
     await page.getByRole("radio", { name: /Sombre/ }).click();
-    await page.getByRole("radio", { name: "Bleu" }).click();
+    await page.getByRole("radio", { name: "Bleu", exact: true }).click();
     await page.getByRole("button", { name: "Enregistrer" }).click();
     await expect(page.getByText(/Apparence enregistrée/)).toBeVisible();
 
@@ -232,7 +236,8 @@ test.describe("Admin", () => {
     page.once("dialog", (d) => d.accept());
     await item.getByRole("button", { name: `Supprimer ${name}` }).click();
     await expect(item).toHaveCount(0);
-    expect((await request.get(url!)).status()).toBe(404);
+    // La liste se met à jour avant la fin de la suppression côté serveur.
+    await expect.poll(async () => (await request.get(url!)).status()).toBe(404);
   });
 
   test("médias : si l'upload direct vers Vercel Blob échoue, le fichier passe quand même", async ({
@@ -303,7 +308,7 @@ test.describe("Admin", () => {
     const visitor = await browser.newPage();
     await visitor.goto("/");
     const href = await visitor
-      .getByRole("link", { name: /Resume/ })
+      .getByRole("link", { name: /CV/ })
       .first()
       .getAttribute("href");
     await visitor.close();
@@ -312,7 +317,7 @@ test.describe("Admin", () => {
     expect(served.status()).toBe(200);
     expect(served.headers()["content-type"]).toBe("application/pdf");
 
-    // Retour à l'état initial (lien de secours).
+    // CV retiré : le site retombe sur le CV fourni par défaut.
     page.once("dialog", (d) => d.accept());
     await page.getByRole("button", { name: /Retirer/ }).click();
     await expect(page.getByText("CV retiré.")).toBeVisible();

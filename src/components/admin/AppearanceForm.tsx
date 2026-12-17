@@ -185,7 +185,7 @@ export default function AppearanceForm({
               <ColorInput
                 value={customAccent}
                 onChange={setAccent}
-                placeholder="#dc2626"
+                placeholder="#253882"
               />
             </div>
             {warnings.map((w) => (

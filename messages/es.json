@@ -35,10 +35,14 @@
   "About": {
     "eyebrow": "Sobre mí",
     "location": "Ubicación",
-    "status": "Situación",
-    "statusValue": "Abierto a oportunidades",
+    "status": "Disponibilidad",
+    "statusValue": "Prácticas de fin de carrera desde febrero de 2027",
     "email": "Correo",
-    "portraitAlt": "Retrato de {name}"
+    "portraitAlt": "Retrato de {name}",
+    "glance": "En resumen",
+    "education": "Formación",
+    "phone": "Teléfono",
+    "resume": "Descargar mi CV"
   },
   "Journey": {
     "eyebrow": "Trayectoria",

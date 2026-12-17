@@ -30,15 +30,19 @@
     "home": "{name} — home"
   },
   "Hero": {
-    "prefix": "Software"
+    "prefix": ""
   },
   "About": {
     "eyebrow": "About",
     "location": "Location",
-    "status": "Status",
-    "statusValue": "Open to opportunities",
+    "status": "Availability",
+    "statusValue": "Final-year internship (PFE) from February 2027",
     "email": "Email",
-    "portraitAlt": "Portrait of {name}"
+    "portraitAlt": "Portrait of {name}",
+    "glance": "At a glance",
+    "education": "Education",
+    "phone": "Phone",
+    "resume": "Download my CV"
   },
   "Journey": {
     "eyebrow": "Journey",

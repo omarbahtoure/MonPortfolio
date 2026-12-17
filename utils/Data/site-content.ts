@@ -30,74 +30,68 @@ export interface SettingsText {
 
 export const heroContent: HeroText & { translations: Record<Lang, HeroText> } =
   {
-    tagline: "WELCOME TO MY UNIVERSE",
-    headingTop: "Crafting Digital",
-    headingBottom: "Masterpieces",
-    designation: "Full-Stack Web/Mobile & AI/Data and Designer",
+    tagline: "Open to a final-year internship (PFE) · from February 2027",
+    headingTop: "I build reliable back-ends",
+    headingBottom: "and agentic AI products.",
+    designation: "Software Engineering & AI Student",
     alternateWords: [
-      "Developer.",
-      "DevOps.",
-      "Engineer.",
-      "Blogger.",
-      "Innovator.",
-      "Designer.",
+      "Back-end Engineer.",
+      "AI Engineer.",
+      "Full-Stack Developer.",
+      "DevOps Enthusiast.",
     ],
     subheading:
-      "dedicated to building high-performance, user-focused digital products",
-    ctaPrimaryLabel: "Let's Collaborate",
-    ctaResumeLabel: "Get Resume",
+      "3rd-year software engineering student at ENIAD Berkane and former AI & back-end intern at AriMayi. I design APIs, event-driven systems and LLM-powered features — from architecture to deployment.",
+    ctaPrimaryLabel: "Get in touch",
+    ctaResumeLabel: "Download CV",
     translations: {
       fr: {
-        tagline: "BIENVENUE DANS MON UNIVERS",
-        headingTop: "Créer des",
-        headingBottom: "chefs-d'œuvre numériques",
-        designation: "Full-Stack Web/Mobile, IA/Data et Designer",
+        tagline: "Disponible pour un stage PFE · dès février 2027",
+        headingTop: "Je conçois des back-ends fiables",
+        headingBottom: "et des produits d'IA agentique.",
+        designation: "Élève ingénieur en génie informatique & IA",
         alternateWords: [
-          "Développeur logiciel.",
-          "Ingénieur DevOps.",
-          "Ingénieur logiciel.",
-          "Blogueur.",
-          "Innovateur.",
-          "Designer.",
+          "Ingénieur back-end.",
+          "Ingénieur IA.",
+          "Développeur Full-Stack.",
+          "Passionné de DevOps.",
         ],
         subheading:
-          "dédié à la création de produits numériques performants et centrés sur l'utilisateur",
-        ctaPrimaryLabel: "Collaborons",
+          "Élève ingénieur en 3e année à l'ENIAD Berkane, ancien stagiaire IA et back-end chez AriMayi. Je conçois des API, des systèmes événementiels et des fonctionnalités à base de LLM, de l'architecture au déploiement.",
+        ctaPrimaryLabel: "Me contacter",
         ctaResumeLabel: "Télécharger mon CV",
       },
       es: {
-        tagline: "BIENVENIDO A MI UNIVERSO",
-        headingTop: "Creando obras maestras",
-        headingBottom: "digitales",
-        designation: "Full-Stack Web/Móvil, IA/Data y Diseñador",
+        tagline:
+          "Disponible para prácticas de fin de carrera · desde febrero de 2027",
+        headingTop: "Construyo back-ends fiables",
+        headingBottom: "y productos de IA agéntica.",
+        designation: "Estudiante de ingeniería informática e IA",
         alternateWords: [
-          "Desarrollador de software.",
-          "Ingeniero DevOps.",
-          "Ingeniero de software.",
-          "Bloguero.",
-          "Innovador.",
-          "Diseñador.",
+          "Ingeniero back-end.",
+          "Ingeniero de IA.",
+          "Desarrollador Full-Stack.",
+          "Apasionado de DevOps.",
         ],
         subheading:
-          "dedicado a crear productos digitales de alto rendimiento centrados en el usuario",
-        ctaPrimaryLabel: "Colaboremos",
+          "Estudiante de 3.er año de ingeniería informática en la ENIAD Berkane y exbecario de IA y back-end en AriMayi. Diseño API, sistemas orientados a eventos y funciones basadas en LLM, de la arquitectura al despliegue.",
+        ctaPrimaryLabel: "Contáctame",
         ctaResumeLabel: "Descargar CV",
       },
       ar: {
-        tagline: "مرحبًا بك في عالمي",
-        headingTop: "صناعة",
-        headingBottom: "روائع رقمية",
-        designation: "Full-Stack ويب وهاتف، ذكاء اصطناعي وبيانات، ومصمّم",
+        tagline: "متاح لتدريب نهاية الدراسة (PFE) · ابتداءً من فبراير 2027",
+        headingTop: "أبني أنظمة خلفية موثوقة",
+        headingBottom: "ومنتجات ذكاء اصطناعي وكيلي.",
+        designation: "طالب مهندس في هندسة البرمجيات والذكاء الاصطناعي",
         alternateWords: [
-          "مطوّر برمجيات.",
-          "مهندس DevOps.",
-          "مهندس برمجيات.",
-          "مدوّن.",
-          "مبتكر.",
-          "مصمّم.",
+          "مهندس أنظمة خلفية.",
+          "مهندس ذكاء اصطناعي.",
+          "مطوّر Full-Stack.",
+          "شغوف بـ DevOps.",
         ],
-        subheading: "مكرّس لبناء منتجات رقمية عالية الأداء تتمحور حول المستخدم",
-        ctaPrimaryLabel: "لنتعاون",
+        subheading:
+          "طالب مهندس في السنة الثالثة بالمدرسة الوطنية للذكاء الاصطناعي والرقمنة ببركان، ومتدرب سابق في الذكاء الاصطناعي والأنظمة الخلفية لدى AriMayi. أصمّم واجهات برمجية وأنظمة قائمة على الأحداث وميزات تعتمد على نماذج اللغة، من المعمارية إلى النشر.",
+        ctaPrimaryLabel: "تواصل معي",
         ctaResumeLabel: "تحميل السيرة الذاتية",
       },
     },
@@ -107,27 +101,27 @@ export const profileContent: ProfileText & {
   translations: Record<Lang, ProfileText>;
 } = {
   aboutTitle: "About",
-  aboutHighlight: "The Software Engineer",
+  aboutHighlight: "the engineer",
   description:
-    "Junior Web & Mobile Developer, DevOps, Designer, and Blogger. I combine code, AI, and content creation to build strong brand identities and high-performance digital experiences.",
+    "Software engineering student focused on Full-Stack development and agentic AI. During my internship at AriMayi, I built event-driven orchestration modules, AI-based risk scoring and multi-tenant REST APIs with Django, PostgreSQL and LangChain.\n\nI bring autonomy, rigour and a strong sense of responsibility — also sharpened by leading a kitchen team alongside my studies. I am looking for a final-year (PFE) internship from February 2027, on site and/or remote, with a possible pre-hiring.",
   translations: {
     fr: {
       aboutTitle: "À propos de",
-      aboutHighlight: "l'ingénieur logiciel",
+      aboutHighlight: "l'ingénieur",
       description:
-        "Développeur Web & Mobile junior, DevOps, designer et blogueur. J'associe code, IA et création de contenu pour bâtir des identités de marque fortes et des expériences numériques performantes.",
+        "Élève ingénieur orienté Full-Stack et IA agentique. Pendant mon stage chez AriMayi, j'ai conçu des modules d'orchestration événementiels, un scoring de risque basé sur l'IA et des API REST multi-tenant avec Django, PostgreSQL et LangChain.\n\nJ'apporte autonomie, rigueur et un fort sens des responsabilités, renforcé par la coordination d'une équipe en cuisine en parallèle de mes études. Je recherche un stage PFE dès février 2027, sur site et/ou à distance, avec possibilité de pré-embauche.",
     },
     es: {
       aboutTitle: "Sobre",
-      aboutHighlight: "el ingeniero de software",
+      aboutHighlight: "el ingeniero",
       description:
-        "Desarrollador web y móvil junior, DevOps, diseñador y bloguero. Combino código, IA y creación de contenido para construir identidades de marca sólidas y experiencias digitales de alto rendimiento.",
+        "Estudiante de ingeniería de software orientado al desarrollo Full-Stack y a la IA agéntica. Durante mis prácticas en AriMayi, desarrollé módulos de orquestación orientados a eventos, una puntuación de riesgo basada en IA y API REST multi-tenant con Django, PostgreSQL y LangChain.\n\nAporto autonomía, rigor y un fuerte sentido de la responsabilidad, reforzado al coordinar un equipo de cocina en paralelo a mis estudios. Busco prácticas de fin de carrera (PFE) desde febrero de 2027, presenciales y/o en remoto, con posibilidad de preincorporación.",
     },
     ar: {
       aboutTitle: "نبذة عن",
-      aboutHighlight: "مهندس البرمجيات",
+      aboutHighlight: "المهندس",
       description:
-        "مطوّر ويب وتطبيقات هاتف مبتدئ، مهتم بـ DevOps، مصمّم ومدوّن. أجمع بين البرمجة والذكاء الاصطناعي وصناعة المحتوى لبناء هويات قوية للعلامات وتجارب رقمية عالية الأداء.",
+        "طالب مهندس برمجيات مهتم بتطوير Full-Stack والذكاء الاصطناعي الوكيلي. خلال تدريبي لدى AriMayi، طوّرت وحدات تنسيق قائمة على الأحداث، وتقييمًا للمخاطر يعتمد على الذكاء الاصطناعي، وواجهات REST متعددة المستأجرين باستخدام Django وPostgreSQL وLangChain.\n\nأتميّز بالاستقلالية والصرامة وروح المسؤولية، التي عزّزتها قيادة فريق مطبخ بالتوازي مع دراستي. أبحث عن تدريب نهاية الدراسة (PFE) ابتداءً من فبراير 2027، حضوريًا و/أو عن بُعد، مع إمكانية ما قبل التوظيف.",
     },
   },
 };
@@ -137,7 +131,7 @@ export const settingsContent: SettingsText & {
 } = {
   siteTitle: "Bah Oumar Touré Portfolio",
   metaDescription:
-    "Portfolio of Bah Oumar Touré — engineering student at ENIAD Berkane. AI, Data, DevOps & Full-Stack.",
+    "Portfolio of Bah Oumar Touré — software engineering student at ENIAD Berkane, Full-Stack & agentic AI. Open to a final-year internship (PFE) from February 2027.",
   footerTagline:
     "A curated showcase of high-performance full-stack applications, AI experiments, and intuitive digital experiences built with purpose.",
   address: "Berkane, Morocco",
@@ -145,7 +139,7 @@ export const settingsContent: SettingsText & {
     fr: {
       siteTitle: "Portfolio de Bah Oumar Touré",
       metaDescription:
-        "Portfolio de Bah Oumar Touré — Étudiant ingénieur ENIAD Berkane. IA, Data, DevOps & Full-Stack.",
+        "Portfolio de Bah Oumar Touré — élève ingénieur en génie informatique à l'ENIAD Berkane, Full-Stack et IA agentique. Disponible pour un stage PFE dès février 2027.",
       footerTagline:
         "Une sélection d'applications full-stack performantes, d'expérimentations en IA et d'expériences numériques intuitives, conçues avec soin.",
       address: "Berkane, Maroc",
@@ -153,7 +147,7 @@ export const settingsContent: SettingsText & {
     es: {
       siteTitle: "Portafolio de Bah Oumar Touré",
       metaDescription:
-        "Portafolio de Bah Oumar Touré — estudiante de ingeniería en la ENIAD Berkane. IA, Data, DevOps y Full-Stack.",
+        "Portafolio de Bah Oumar Touré — estudiante de ingeniería informática en la ENIAD Berkane, Full-Stack e IA agéntica. Disponible para prácticas de fin de carrera desde febrero de 2027.",
       footerTagline:
         "Una selección de aplicaciones full-stack de alto rendimiento, experimentos de IA y experiencias digitales intuitivas, creadas con propósito.",
       address: "Berkane, Marruecos",

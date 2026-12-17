@@ -41,7 +41,7 @@ import { DEFAULT_THEME, sanitizeTheme, type ThemeVM } from "./theme";
  * des données (sinon l'ancien contenu resterait servi jusqu'à la prochaine
  * modification dans l'admin).
  */
-const CACHE_VERSION = "2026-10-31-i18n";
+const CACHE_VERSION = "2026-12-17-cv-profile";
 
 export const CONTENT_TAGS = {
   hero: "hero",

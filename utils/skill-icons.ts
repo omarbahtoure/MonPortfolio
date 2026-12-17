@@ -31,6 +31,17 @@ import {
   SiLangchain,
   SiTensorflow,
   SiClaude,
+  SiOpenjdk,
+  SiDjango,
+  SiRabbitmq,
+  SiRedis,
+  SiCelery,
+  SiNginx,
+  SiSonarqubeserver,
+  SiPostman,
+  SiPytorch,
+  SiKeras,
+  SiPydantic,
 } from "react-icons/si";
 import { IconType } from "react-icons";
 import {
@@ -260,6 +271,32 @@ export const getSkillIcon = (skill: string): IconType => {
     case "autonomie":
       return TbCompass;
 
+    // --- Ajouts du CV (déc. 2026) ---
+    case "java":
+      return SiOpenjdk;
+    case "django":
+    case "django rest framework":
+    case "drf":
+      return SiDjango;
+    case "rabbitmq":
+      return SiRabbitmq;
+    case "redis":
+    case "redis / valkey":
+      return SiRedis;
+    case "celery":
+      return SiCelery;
+    case "nginx":
+      return SiNginx;
+    case "sonarqube":
+      return SiSonarqubeserver;
+    case "postman":
+      return SiPostman;
+    case "pytorch":
+      return SiPytorch;
+    case "keras":
+      return SiKeras;
+    case "pydantic":
+      return SiPydantic;
     default:
       return TbCode;
   }
@@ -404,6 +441,31 @@ export const getSkillColor = (skill: string): string => {
       return "#D97757";
 
     // Pas de couleur de marque : l'icône prend la couleur d'accent du thème.
+    case "java":
+      return "#e76f00";
+    case "django":
+    case "django rest framework":
+    case "drf":
+      return "#0c4b33";
+    case "rabbitmq":
+      return "#ff6600";
+    case "redis":
+    case "redis / valkey":
+      return "#dc382d";
+    case "celery":
+      return "#37814a";
+    case "nginx":
+      return "#009639";
+    case "sonarqube":
+      return "#4e9bcd";
+    case "postman":
+      return "#ff6c37";
+    case "pytorch":
+      return "#ee4c2c";
+    case "keras":
+      return "#d00000";
+    case "pydantic":
+      return "#e92063";
     default:
       return "";
   }

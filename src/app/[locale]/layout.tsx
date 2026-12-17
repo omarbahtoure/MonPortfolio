@@ -92,9 +92,9 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       siteName,
       images: [
         {
-          url: "/Website-overview.png",
-          width: 1031,
-          height: 1024,
+          url: "/og-image.png",
+          width: 1200,
+          height: 630,
           alt: t("ogImageAlt"),
         },
       ],
@@ -108,7 +108,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       card: "summary_large_image",
       title: t("twitterTitle"),
       description: t("ogDescription"),
-      images: ["/Website-overview.png"],
+      images: ["/og-image.png"],
       creator: "@bahoumartoure",
     },
     robots: {
@@ -123,9 +123,16 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       },
     },
     icons: {
-      icon: "/favicon.ico",
+      icon: [
+        { url: "/favicon.ico", sizes: "48x48" },
+        {
+          url: "/Pwa-logos/icon512_rounded.png",
+          sizes: "512x512",
+          type: "image/png",
+        },
+      ],
       shortcut: "/favicon.ico",
-      apple: "/Pwa-logos/new-icons/manifest-icon-192.maskable.png",
+      apple: "/Pwa-logos/new-icons/apple-icon-180.png",
     },
   };
 }

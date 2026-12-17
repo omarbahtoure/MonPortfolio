@@ -23,15 +23,98 @@ export interface ProjectData extends ProjectText {
 
 export const projectsData: ProjectData[] = [
   {
+    id: 12,
+    name: "AriMayi — AI & Back-end Systems",
+    description:
+      "Software engineering internship (remote, Île-de-France): orchestration and reporting modules that integrate AI analysis results into risk scores and recommendations, an event-driven architecture coordinating the modules, and multi-tenant REST APIs with traceability and idempotency.",
+    tools: [
+      "Python",
+      "Django",
+      "Django REST Framework",
+      "PostgreSQL",
+      "Pydantic",
+      "LangChain",
+      "LLM",
+      "Pytest",
+      "HTTPX",
+      "OpenAPI",
+      "Docker",
+      "Next.js",
+      "Nginx",
+    ],
+    role: "Software Engineering Intern — AI & Back-end",
+    code: "",
+    demo: "",
+    date: "2026-10-31",
+    images: ["/projects/arimayi/orchestration.png"],
+    videos: [""],
+    highlights: [
+      "Designed and built orchestration and reporting modules integrating AI analysis results (risk scores, recommendations).",
+      "Architected an event-driven solution to coordinate the modules and aggregate their data.",
+      "Developed multi-tenant REST APIs with traceability and idempotency, covered by automated tests.",
+    ],
+    challenges: [
+      "Guaranteeing idempotent, traceable processing across tenants.",
+      "Turning LLM outputs into reliable, structured data (Pydantic validation).",
+    ],
+    translations: {
+      fr: {
+        name: "AriMayi — IA et systèmes back-end",
+        description:
+          "Stage d'ingénieur logiciel (à distance, Île-de-France) : modules d'orchestration et de reporting intégrant les résultats d'analyse IA (scores de risque, recommandations), architecture événementielle pour coordonner les modules, et API REST multi-tenant avec traçabilité et idempotence.",
+        role: "Stagiaire ingénieur logiciel — IA et back-end",
+        highlights: [
+          "Conception et développement de modules d'orchestration et de reporting intégrant les résultats d'analyse IA (scores de risque, recommandations).",
+          "Architecture d'une solution événementielle robuste pour coordonner les modules et agréger les données.",
+          "Développement d'API REST multi-tenant avec traçabilité et idempotence, couvertes par des tests automatisés.",
+        ],
+        challenges: [
+          "Garantir des traitements idempotents et traçables pour chaque tenant.",
+          "Transformer les sorties de LLM en données structurées fiables (validation Pydantic).",
+        ],
+      },
+      es: {
+        name: "AriMayi — IA y sistemas back-end",
+        description:
+          "Prácticas de ingeniería de software (en remoto, Île-de-France): módulos de orquestación y de informes que integran los resultados de análisis de IA (puntuaciones de riesgo, recomendaciones), una arquitectura orientada a eventos para coordinar los módulos y API REST multi-tenant con trazabilidad e idempotencia.",
+        role: "Ingeniero de software en prácticas — IA y back-end",
+        highlights: [
+          "Diseño y desarrollo de módulos de orquestación y de informes que integran resultados de análisis de IA (puntuaciones de riesgo, recomendaciones).",
+          "Arquitectura orientada a eventos para coordinar los módulos y agregar sus datos.",
+          "Desarrollo de API REST multi-tenant con trazabilidad e idempotencia, cubiertas por pruebas automatizadas.",
+        ],
+        challenges: [
+          "Garantizar procesos idempotentes y trazables para cada tenant.",
+          "Convertir las salidas de LLM en datos estructurados fiables (validación con Pydantic).",
+        ],
+      },
+      ar: {
+        name: "AriMayi — الذكاء الاصطناعي والأنظمة الخلفية",
+        description:
+          "تدريب في هندسة البرمجيات (عن بُعد، إيل دو فرانس): وحدات تنسيق وتقارير تدمج نتائج تحليل الذكاء الاصطناعي (درجات المخاطر والتوصيات)، ومعمارية قائمة على الأحداث لتنسيق الوحدات، وواجهات REST متعددة المستأجرين مع التتبع وضمان عدم التكرار (idempotence).",
+        role: "متدرب مهندس برمجيات — ذكاء اصطناعي وواجهات خلفية",
+        highlights: [
+          "تصميم وتطوير وحدات تنسيق وتقارير تدمج نتائج تحليل الذكاء الاصطناعي (درجات المخاطر والتوصيات).",
+          "تصميم معمارية قائمة على الأحداث لتنسيق الوحدات وتجميع البيانات.",
+          "تطوير واجهات REST متعددة المستأجرين مع التتبع وعدم التكرار، مغطاة باختبارات آلية.",
+        ],
+        challenges: [
+          "ضمان معالجة قابلة للتتبع وغير مكررة لكل مستأجر.",
+          "تحويل مخرجات نماذج اللغة إلى بيانات منظمة وموثوقة (التحقق عبر Pydantic).",
+        ],
+      },
+    },
+  },
+  {
     id: 9,
     name: "Yahya-Express",
     description:
       "Development of the back-end API and a dedicated mobile app for an express delivery solution. REST architecture, management of rides, drivers and real-time delivery tracking. My first experience in a professional development environment.",
-    tools: ["Spring Boot", "REST API", "MySQL", "JWT"],
-    role: "Backend Developer (Professional)",
+    tools: ["Spring Boot", "REST API", "PostgreSQL", "JWT", "Flutter", "Git"],
+    role: "Dev Assistant — Back-end & Mobile (Jan. – Nov. 2026)",
     code: "https://github.com/Yahya-Express/backend-api",
     demo: "",
-    date: "2025-05-20",
+    date: "2026-11-30",
     images: ["/projects/yahya-express/api-doc.png"],
     videos: [""],
     highlights: [
@@ -47,7 +130,7 @@ export const projectsData: ProjectData[] = [
       fr: {
         description:
           "Développement de l'API back-end et d'une application mobile dédiée à une solution de livraison express. Architecture REST, gestion des courses, des chauffeurs et du suivi de livraison en temps réel. Première expérience en environnement de développement professionnel.",
-        role: "Développeur back-end (expérience pro)",
+        role: "Dev Assistant — back-end et mobile (janv. – nov. 2026)",
         highlights: [
           "Conception d'une API REST sécurisée pour une solution de livraison.",
           "Gestion des entités métier : courses, chauffeurs, clients, suivi.",
@@ -61,7 +144,7 @@ export const projectsData: ProjectData[] = [
       es: {
         description:
           "Desarrollo de la API back-end y de una aplicación móvil dedicada para una solución de entrega exprés. Arquitectura REST, gestión de trayectos, conductores y seguimiento de entregas en tiempo real. Mi primera experiencia en un entorno de desarrollo profesional.",
-        role: "Desarrollador back-end (profesional)",
+        role: "Dev Assistant — back-end y móvil (ene. – nov. 2026)",
         highlights: [
           "Diseño de una API REST segura para una solución de entregas.",
           "Gestión de las entidades de negocio: trayectos, conductores, clientes y seguimiento.",
@@ -75,7 +158,7 @@ export const projectsData: ProjectData[] = [
       ar: {
         description:
           "تطوير واجهة برمجة التطبيقات الخلفية وتطبيق هاتف مخصص لحل توصيل سريع. معمارية REST، وإدارة الرحلات والسائقين وتتبع التوصيل في الوقت الفعلي. أول تجربة لي في بيئة تطوير احترافية.",
-        role: "مطوّر الواجهة الخلفية (تجربة مهنية)",
+        role: "مساعد مطوّر — الواجهة الخلفية والهاتف (يناير – نوفمبر 2026)",
         highlights: [
           "تصميم واجهة REST آمنة لحل توصيل.",
           "إدارة كيانات العمل: الرحلات، السائقون، الزبائن، والتتبع.",

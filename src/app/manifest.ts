@@ -4,7 +4,8 @@ export default function manifest(): MetadataRoute.Manifest {
   return {
     name: "Bah Oumar Touré Portfolio",
     short_name: "Bah Oumar Touré",
-    description: "Portfolio de Bah Oumar Touré — IA, Data, DevOps & Full-Stack",
+    description:
+      "Portfolio de Bah Oumar Touré — élève ingénieur en génie informatique, Full-Stack et IA agentique",
     start_url: "/",
     display: "standalone",
     background_color: "#ffffff",
@@ -38,7 +39,7 @@ export default function manifest(): MetadataRoute.Manifest {
     screenshots: [
       {
         src: "/Website-overview.png",
-        sizes: "1031x1024",
+        sizes: "1440x900",
         type: "image/png",
         label: "Portfolio de Bah Oumar Touré",
       },

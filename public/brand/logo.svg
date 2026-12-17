@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 60 100">
+  <path d="M23 2H58V19H35V98H23Z" fill="#253882"/>
+  <text transform="translate(17.4 98) rotate(-90)" font-family="Inter Display, Inter, sans-serif" font-weight="800" font-size="14.6" letter-spacing="0.3" fill="#18181b">TOURE</text>
+  <rect x="3" y="2" width="16" height="42" rx="8" fill="#253882"/>
+  <text transform="translate(15.6 39.5) rotate(-90)" font-family="Inter, sans-serif" font-weight="500" font-size="13.5" fill="#fff">tech</text>
+</svg>

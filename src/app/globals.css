@@ -11,7 +11,7 @@
   /* .light force le thème clair sur un sous-arbre (ex. aperçu dans l'admin). */
   :root,
   .light {
-    --brand: 0 72% 51%;
+    --brand: 228 56% 33%;
     --brand-foreground: 0 0% 100%;
 
     --background: 0 0% 100%;

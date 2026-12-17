@@ -1,17 +1,15 @@
 export const personalData = {
   name: "< Bah Oumar Touré />",
-  profile: "/profile.png",
-  designation: "Full-Stack Web/Mobile & AI/Data and Designer",
+  profile: "/profile-portrait.webp",
+  designation: "Software Engineering & AI Student",
   designationAlternateWords: [
-    "Developer.",
-    "DevOps.",
-    "Engineer.",
-    "Blogger.",
-    "Innovator.",
-    "Designer.",
+    "Back-end Engineer.",
+    "AI Engineer.",
+    "Full-Stack Developer.",
+    "DevOps Enthusiast.",
   ],
   description:
-    "Junior Web & Mobile Developer, DevOps, Designer, and Blogger. I combine code, AI, and content creation to build strong brand identities and high-performance digital experiences.",
+    "Software engineering student focused on Full-Stack development and agentic AI. Open to a final-year internship (PFE) from February 2027.",
   email: "o.t.bahtoure@gmail.com",
   phone: "+212 7 05 10 76 86",
   address: "Berkane/Maroc",
@@ -24,6 +22,6 @@ export const personalData = {
     "https://stackexchange.com/users/31998031/bah-tour%c3%a9-oumar-toure",
   devUsername: "Toure Dev",
   leetcode: "https://leetcode.com",
-  resume:
-    "https://drive.google.com/file/d/1n8PTGzNBvFG3cxgWXIxvEnZdL8Mag__w/view?usp=sharing",
+  // CV publié par défaut (fichier statique) ; remplaçable dans Admin › Paramètres.
+  resume: "/cv/oumar-bah-toure-cv.pdf",
 };

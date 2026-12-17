@@ -17,6 +17,7 @@ import { projectsData } from "../utils/Data/projects-data";
 import { skillsData } from "../utils/Data/skills";
 import { experiences } from "../utils/Data/experience";
 import { educations } from "../utils/Data/educations";
+import { activities } from "../utils/Data/activities";
 import {
   heroContent,
   profileContent,
@@ -58,15 +59,29 @@ async function main() {
   await prisma.socialLink.deleteMany();
   await prisma.experience.deleteMany();
   await prisma.education.deleteMany();
+  await prisma.activity.deleteMany();
 
-  // --- Média de profil (photo /profile.png) ---
+  // --- Média de profil (portrait détouré, fond transparent) ---
   const profileMedia = await prisma.media.create({
     data: {
       url: personalData.profile,
       filename: basename(personalData.profile),
-      mimeType: "image/png",
+      mimeType: "image/webp",
+      width: 1000,
+      height: 1000,
       kind: MediaKind.IMAGE,
       alt: "Photo de Bah Oumar Touré",
+    },
+  });
+
+  // --- CV publié par défaut (PDF statique de /public/cv) ---
+  const resumeMedia = await prisma.media.create({
+    data: {
+      url: personalData.resume,
+      filename: basename(personalData.resume),
+      mimeType: "application/pdf",
+      kind: MediaKind.DOCUMENT,
+      alt: "CV de Bah Oumar Touré",
     },
   });
 
@@ -111,7 +126,7 @@ async function main() {
       address: settingsContent.address,
       footerTagline: settingsContent.footerTagline,
       translations: json(settingsContent.translations),
-      resumeExternalUrl: personalData.resume,
+      publishedResumeId: resumeMedia.id,
       sections: {
         hero: { visible: true, order: 0 },
         about: { visible: true, order: 1 },
@@ -221,6 +236,19 @@ async function main() {
     })),
   });
 
+  // --- Activités parauniversitaires ---
+  await prisma.activity.createMany({
+    data: activities.map((a, i) => ({
+      title: a.title,
+      organization: a.organization,
+      duration: a.duration,
+      details: a.details,
+      order: i,
+      active: true,
+      translations: json(a.translations),
+    })),
+  });
+
   // --- Projets (+ images) ---
   for (let i = 0; i < projectsData.length; i++) {
     const p = projectsData[i];
@@ -281,6 +309,7 @@ async function main() {
     socials: await prisma.socialLink.count(),
     experiences: await prisma.experience.count(),
     educations: await prisma.education.count(),
+    activities: await prisma.activity.count(),
     medias: await prisma.media.count(),
   };
   console.log("✅ Seed terminé :", counts);

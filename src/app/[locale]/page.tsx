@@ -56,8 +56,13 @@ export default async function Home({ params }: Props) {
 
   return (
     <>
-      <Hero hero={hero} socials={socials} />
-      <About profile={profile} settings={settings} />
+      <Hero
+        hero={hero}
+        socials={socials}
+        portrait={profile.image}
+        location={settings.address}
+      />
+      <About profile={profile} settings={settings} education={educations[0]} />
       <Journey
         experiences={experiences}
         educations={educations}

@@ -19,6 +19,16 @@ test.describe("Site public", () => {
     );
     expect(bg).toBe("rgb(255, 255, 255)");
 
+    // Profil à jour : portrait, CV fourni par défaut, stage AriMayi.
+    await expect(page.getByRole("img", { name: /Portrait of/ })).toBeVisible();
+    const cv = page.getByRole("link", { name: "Download CV" }).first();
+    await expect(cv).toHaveAttribute("href", "/cv/oumar-bah-toure-cv.pdf");
+    const pdf = await page.request.get("/cv/oumar-bah-toure-cv.pdf");
+    expect(pdf.status()).toBe(200);
+    await expect(
+      page.locator("#experience").getByText("July 2026 – October 2026"),
+    ).toBeVisible();
+
     await page
       .getByRole("navigation", { name: "Main navigation" })
       .getByRole("link", { name: "Projects" })
@@ -98,8 +108,9 @@ test.describe("Site public", () => {
   }) => {
     await page.goto("/projects");
     await expect(page.locator("article h3").first()).toHaveText(
-      "Yahya-Express",
+      "AriMayi — AI & Back-end Systems",
     );
+    await expect(page.locator("article h3").nth(1)).toHaveText("Yahya-Express");
     const images = page.locator("article img");
     await expect(images.first()).toBeVisible();
     const broken = await images.evaluateAll(
@@ -158,7 +169,7 @@ test.describe("Site public", () => {
     await page.goto("/fr/projects");
     await expect(page.locator("h1")).toHaveText("Toutes mes réalisations");
     await expect(page.locator("article").first()).toContainText(
-      "Développement de l'API back-end",
+      "modules d'orchestration et de reporting",
     );
   });
 
@@ -166,7 +177,7 @@ test.describe("Site public", () => {
     await page.goto("/es");
     await expect(page.locator("html")).toHaveAttribute("lang", "es");
     await expect(page.getByRole("heading", { level: 1 })).toContainText(
-      "Creando",
+      "Construyo back-ends fiables",
     );
 
     await page.goto("/ar/projects/9");

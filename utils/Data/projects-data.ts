@@ -515,7 +515,7 @@ export const projectsData: ProjectData[] = [
     tools: ["ReactJs", "Tailwind CSS", "OpenWeather API", "Geolocation API"],
     role: "Full-Stack Developer",
     code: "",
-    demo: "https://meteolive.bahoumartoure.com/",
+    demo: "https://meteolive.vercel.app/",
     date: "2026-01-20",
     images: ["/projects/meteolive/dashboard.png"],
     videos: [""],
